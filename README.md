@@ -3,7 +3,7 @@
 An end-to-end pipeline. From scraping the data, cleaning it and running through a model.
 
 # Project description
-The goal was to predict the category of product based on nutrition facts.
+The goal is to predict the category of product based on its nutrition facts.
 
 # 1.Data description
 The data was entirely scraped by me from SAS supermarket website https://www.sas.am/en/ and kept in .csv file(exclusive dataset) mainly using *requests* and *BeautifulSoup* libraries. Also *playwrigth* was used for buttong pressing and *asyncio* with *aiohttp* for sending new requests while still waiting for the old one to response because every product is a request on its own(pseudo parallelism).
